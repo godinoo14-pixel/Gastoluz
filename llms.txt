@@ -38,6 +38,7 @@ Calculadoras gratuitas en español para España, sin registro. Cada página expl
 - [Cuánto cuesta cargar un coche eléctrico en casa: por carga y cada 100 km](https://gastoluz.es/coste-cargar-coche-electrico.html): Cuánto cuesta cargar tu coche eléctrico en casa o en la calle: por carga, cada 100 km y al mes, con el precio de la luz de hoy y la hora más barata para enchufarlo.
 - [Calculadora de placas solares: cuántas necesito, ahorro y amortización](https://gastoluz.es/calculadora-placas-solares.html): Calcula cuántas placas solares necesitas para tu casa según tu consumo y tu zona de España, cuánto ahorrarás al año con autoconsumo y compensación de excedentes y en cuántos años se amortiza.
 - [¿Cuánto gasta un termo eléctrico al mes? Coste de cada ducha en luz y agua](https://gastoluz.es/coste-ducha-termo.html): Calcula cuánto gasta tu termo eléctrico al mes y cuánto cuesta cada ducha en luz y agua según los minutos, el caudal, la época del año y el precio de la luz de hoy, con las pérdidas del termo incluidas.
+- [Cómo bajar la factura de la luz en invierno: 10 cambios con cifras](https://gastoluz.es/guia-bajar-factura-luz-invierno.html): Guía práctica para pagar menos luz en invierno: horarios del PVPC, calefacción, potencia contratada, bono social y aparatos, con ejemplos en euros y una calculadora.
 
 ## Sobre el sitio
 
