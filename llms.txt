@@ -40,6 +40,7 @@ Calculadoras gratuitas en español para España, sin registro. Cada página expl
 - [¿Cuánto gasta un termo eléctrico al mes? Coste de cada ducha en luz y agua](https://gastoluz.es/coste-ducha-termo.html): Calcula cuánto gasta tu termo eléctrico al mes y cuánto cuesta cada ducha en luz y agua según los minutos, el caudal, la época del año y el precio de la luz de hoy, con las pérdidas del termo incluidas.
 - [Cómo bajar la factura de la luz en invierno: 10 cambios con cifras](https://gastoluz.es/guia-bajar-factura-luz-invierno.html): Guía práctica para pagar menos luz en invierno: horarios del PVPC, calefacción, potencia contratada, bono social y aparatos, con ejemplos en euros y una calculadora.
 - [PVPC o mercado libre: cuál te conviene y cómo decidir](https://gastoluz.es/guia-pvpc-o-mercado-libre.html): Guía para elegir entre la tarifa regulada PVPC y una tarifa del mercado libre según tu consumo y tus horarios, con ejemplos, el bono social y las trampas más comunes.
+- [Cómo leer la factura de la luz línea a línea (con ejemplo)](https://gastoluz.es/guia-entender-factura-luz.html): Guía para entender tu factura de la luz: potencia, energía, bono social, impuesto eléctrico, contador e IVA, con un ejemplo en euros y qué revisar para no pagar de más.
 
 ## Sobre el sitio
 
